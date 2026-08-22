@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.egg
+
+# Model artifacts (large files)
+checkpoints/
+onnx/
+data/
+*.pt
+*.onnx
+*.plan
+
+# Rust
+daemon/target/
+
+# Config secrets
+config/threshold.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

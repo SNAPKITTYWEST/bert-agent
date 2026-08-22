@@ -1,0 +1,88 @@
+SOVEREIGN TRI-LICENSE
+=====================
+Copyright (C) 2026 Ahmad Ali Parr, Jessica L. Williams / SNAPKITTYWEST
+Bel Esprit D'Accord Irrevocable Trust
+
+This software is released under the following tri-license. You may choose
+any one of the three licenses below to govern your use of this software.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+LICENSE 1 — AGPL-3.0-only (Open Source / Community Use)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+GNU AFFERO GENERAL PUBLIC LICENSE
+Version 3, 19 November 2007
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published
+by the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU Affero General Public License for more details.
+
+Full AGPL-3.0 text: https://www.gnu.org/licenses/agpl-3.0.txt
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+LICENSE 2 — BSL 1.1 → MIT (Commercial / Production Use before 2029)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Business Source License 1.1
+
+Parameters:
+  Licensor:           Ahmad Ali Parr / SNAPKITTYWEST
+  Licensed Work:      BERT Cross-Encoder Entailment Agent
+  Additional Use Grant: Production use permitted for fewer than 5 servers
+                        without a commercial license.
+  Change Date:        2029-01-01
+  Change License:     MIT
+
+For production deployments of 5 or more inference servers, or for
+embedding this software in a commercial product for distribution,
+a commercial license is required. Contact: snapkittywest@pm.me
+
+After 2029-01-01, this code converts automatically to MIT.
+
+Full BSL 1.1 text: https://mariadb.com/bsl11/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+LICENSE 3 — MIT (Post-2029 / Converted)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the "Software"),
+to deal in the Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Software, and to permit persons to whom the
+Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PROTECTED INVENTIONS (all three licenses)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The following inventions are patent-pending and protected regardless of
+which license you select:
+
+  1. WORM-chained cryptographic attestation for NLI inference results
+  2. Dual-trigger batching with bounded latency guarantee (batch OR timer)
+  3. FPR=0.0 threshold calibration protocol for hallucination detection
+  4. BLAKE3 + bincode deterministic attestation seal format
+  5. ERE gate integration with NLI verdict propagation
+  6. TensorRT + ONNX Runtime dual-backend session with .plan caching
+
+Ahmad Ali Parr / Jessica L. Williams / SNAPKITTYWEST / 2026

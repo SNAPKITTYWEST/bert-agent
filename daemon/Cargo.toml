@@ -1,0 +1,45 @@
+[package]
+name = "bert-daemon"
+version = "1.0.0"
+edition = "2021"
+authors = ["Ahmad Ali Parr", "Jessica L. Williams <snapkittywest@gmail.com>"]
+description = "BERT Cross-Encoder inference daemon — TensorRT FP16 + BLAKE3 attestation + WORM ledger"
+license = "AGPL-3.0-only"
+
+[[bin]]
+name = "bert-daemon"
+path = "src/main.rs"
+
+[dependencies]
+# Async runtime
+tokio       = { version = "1",    features = ["full"] }
+
+# ONNX Runtime (ORT) Rust bindings — wraps the ORT C API
+ort         = { version = "2",    features = ["cuda", "tensorrt"] }
+
+# N-dimensional arrays for tensor padding/flattening
+ndarray     = "0.15"
+
+# Serialization (deterministic binary for attestation hashing)
+serde       = { version = "1",    features = ["derive"] }
+bincode     = "1"
+
+# Cryptographic hashing — memory-bandwidth-speed, no latency on GPU path
+blake3      = "1"
+
+# Logging
+log         = "0.4"
+env_logger  = "0.11"
+
+# gRPC / HTTP server for incoming (claim, chunk) requests
+tonic       = { version = "0.11", features = ["transport"] }
+prost       = "0.12"
+axum        = "0.7"
+tower       = "0.4"
+
+# Config file
+serde_json  = "1"
+clap        = { version = "4",    features = ["derive"] }
+
+[build-dependencies]
+tonic-build = "0.11"
